@@ -1,0 +1,6 @@
+{
+  "name": "tradewatch-io",
+  "version": "0.9.0",
+  "description": "TradeWatch.io TypeScript SDK",
+  "license": "MIT"
+}
