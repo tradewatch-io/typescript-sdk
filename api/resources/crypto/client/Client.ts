@@ -546,8 +546,8 @@ export class CryptoClient {
      * @example
      *     await client.crypto.getHistoricalTicks({
      *         symbol: "BTCUSD",
-     *         start: 1797206400,
-     *         end: 1797552000
+     *         start: 1797345000,
+     *         end: 1797345060
      *     })
      */
     public getHistoricalTicks(

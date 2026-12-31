@@ -498,8 +498,8 @@ export class CurrenciesClient {
      * @example
      *     await client.currencies.getHistoricalTicks({
      *         symbol: "EURUSD",
-     *         start: 1797206400,
-     *         end: 1797552000
+     *         start: 1797345000,
+     *         end: 1797345060
      *     })
      */
     public getHistoricalTicks(
