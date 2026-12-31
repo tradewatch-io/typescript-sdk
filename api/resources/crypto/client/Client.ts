@@ -467,10 +467,10 @@ export class CryptoClient {
      *
      * @example
      *     await client.crypto.getHistoricalOhlc({
-     *         symbol: "symbol",
-     *         resolution: "5",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "BTCUSD",
+     *         resolution: "86400",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalOhlc(
@@ -545,9 +545,9 @@ export class CryptoClient {
      *
      * @example
      *     await client.crypto.getHistoricalTicks({
-     *         symbol: "symbol",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "BTCUSD",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalTicks(

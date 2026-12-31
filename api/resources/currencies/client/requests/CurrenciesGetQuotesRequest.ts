@@ -3,7 +3,7 @@
 /**
  * @example
  *     {
- *         symbols: "symbols"
+ *         symbols: "EURUSD,GBPUSD"
  *     }
  */
 export interface CurrenciesGetQuotesRequest {

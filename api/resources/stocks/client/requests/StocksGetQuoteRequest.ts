@@ -3,7 +3,7 @@
 /**
  * @example
  *     {
- *         symbol: "symbol"
+ *         symbol: "AAPL"
  *     }
  */
 export interface StocksGetQuoteRequest {

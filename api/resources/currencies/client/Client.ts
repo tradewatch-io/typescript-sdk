@@ -117,7 +117,7 @@ export class CurrenciesClient {
      *
      * @example
      *     await client.currencies.getQuotes({
-     *         symbols: "symbols"
+     *         symbols: "EURUSD,GBPUSD"
      *     })
      */
     public getQuotes(
@@ -419,10 +419,10 @@ export class CurrenciesClient {
      *
      * @example
      *     await client.currencies.getHistoricalOhlc({
-     *         symbol: "symbol",
-     *         resolution: "5",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "EURUSD",
+     *         resolution: "86400",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalOhlc(
@@ -497,9 +497,9 @@ export class CurrenciesClient {
      *
      * @example
      *     await client.currencies.getHistoricalTicks({
-     *         symbol: "symbol",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "EURUSD",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalTicks(

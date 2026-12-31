@@ -5,10 +5,10 @@ import type * as TradeWatch from "../../../../index.js";
 /**
  * @example
  *     {
- *         symbol: "symbol",
- *         resolution: "5",
- *         start: 1,
- *         end: 1
+ *         symbol: "EURUSD",
+ *         resolution: "86400",
+ *         start: 1797206400,
+ *         end: 1797552000
  *     }
  */
 export interface CurrenciesGetHistoricalOhlcRequest {

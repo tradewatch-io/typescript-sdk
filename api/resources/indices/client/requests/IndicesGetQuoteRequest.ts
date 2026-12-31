@@ -3,7 +3,7 @@
 /**
  * @example
  *     {
- *         symbol: "DJI",
+ *         symbol: "SP500",
  *         precision: 2
  *     }
  */

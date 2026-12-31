@@ -35,6 +35,26 @@ Want to test endpoints without writing code first? Use the [TradeWatch Interacti
 1. Create an API key in the [TradeWatch Dashboard](https://dash.tradewatch.io/register).
 2. Follow platform setup docs: [Getting started](https://tradewatch.io/docs/quickstart).
 
+## Run the SDK from source
+
+Use the [TypeScript SDK source](https://github.com/tradewatch-io/typescript-sdk) with a TypeScript runner such as `tsx`. Save this file as `example.ts` next to the repository’s `index.ts`, set the `TRADEWATCH_API_KEY` environment variable and run `npx tsx example.ts`.
+
+```typescript
+import { TradeWatchClient } from "./index";
+
+async function main() {
+  const apiKey = process.env.TRADEWATCH_API_KEY;
+  if (!apiKey) throw new Error("Set TRADEWATCH_API_KEY");
+  const client = new TradeWatchClient({ apiKey });
+  console.log(await client.crypto.getQuote({ symbol: "BTCUSD" }));
+  console.log(await client.indices.getHistoricalOhlc({
+    symbol: "SP500", resolution: "86400", start: 1797206400, end: 1797552000,
+  }));
+}
+
+main().catch((error) => { console.error(error.message); process.exitCode = 1; });
+```
+
 ## Available Methods
 
 ### `account`
