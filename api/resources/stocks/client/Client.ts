@@ -35,7 +35,7 @@ export class StocksClient {
      *
      * @example
      *     await client.stocks.getQuotes({
-     *         symbols: "symbols"
+     *         symbols: "AAPL,MSFT"
      *     })
      */
     public getQuotes(
@@ -109,7 +109,7 @@ export class StocksClient {
      *
      * @example
      *     await client.stocks.getQuote({
-     *         symbol: "symbol"
+     *         symbol: "AAPL"
      *     })
      */
     public getQuote(
@@ -758,10 +758,10 @@ export class StocksClient {
      *
      * @example
      *     await client.stocks.getHistoricalOhlc({
-     *         symbol: "symbol",
-     *         resolution: "5",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "AAPL",
+     *         resolution: "86400",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalOhlc(
@@ -836,9 +836,9 @@ export class StocksClient {
      *
      * @example
      *     await client.stocks.getHistoricalTicks({
-     *         symbol: "symbol",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "AAPL",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalTicks(

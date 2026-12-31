@@ -35,7 +35,7 @@ export class CommoditiesClient {
      *
      * @example
      *     await client.commodities.getQuotes({
-     *         symbols: "symbols"
+     *         symbols: "GOLD,BRENT"
      *     })
      */
     public getQuotes(
@@ -391,10 +391,10 @@ export class CommoditiesClient {
      *
      * @example
      *     await client.commodities.getHistoricalOhlc({
-     *         symbol: "symbol",
-     *         resolution: "5",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "GOLD",
+     *         resolution: "86400",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalOhlc(
@@ -469,9 +469,9 @@ export class CommoditiesClient {
      *
      * @example
      *     await client.commodities.getHistoricalTicks({
-     *         symbol: "symbol",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "GOLD",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalTicks(

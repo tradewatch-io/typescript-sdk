@@ -3,7 +3,7 @@
 /**
  * @example
  *     {
- *         symbols: "symbols"
+ *         symbols: "GOLD,BRENT"
  *     }
  */
 export interface CommoditiesGetQuotesRequest {

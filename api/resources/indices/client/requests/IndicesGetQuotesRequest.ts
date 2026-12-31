@@ -3,7 +3,7 @@
 /**
  * @example
  *     {
- *         symbols: "symbols"
+ *         symbols: "SP500,NAS100"
  *     }
  */
 export interface IndicesGetQuotesRequest {

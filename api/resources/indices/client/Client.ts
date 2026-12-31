@@ -35,7 +35,7 @@ export class IndicesClient {
      *
      * @example
      *     await client.indices.getQuotes({
-     *         symbols: "symbols"
+     *         symbols: "SP500,NAS100"
      *     })
      */
     public getQuotes(
@@ -109,7 +109,7 @@ export class IndicesClient {
      *
      * @example
      *     await client.indices.getQuote({
-     *         symbol: "DJI",
+     *         symbol: "SP500",
      *         precision: 2
      *     })
      */
@@ -337,10 +337,10 @@ export class IndicesClient {
      *
      * @example
      *     await client.indices.getHistoricalOhlc({
-     *         symbol: "symbol",
-     *         resolution: "5",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "SP500",
+     *         resolution: "86400",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalOhlc(
@@ -415,9 +415,9 @@ export class IndicesClient {
      *
      * @example
      *     await client.indices.getHistoricalTicks({
-     *         symbol: "symbol",
-     *         start: 1,
-     *         end: 1
+     *         symbol: "SP500",
+     *         start: 1797206400,
+     *         end: 1797552000
      *     })
      */
     public getHistoricalTicks(
