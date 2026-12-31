@@ -4,8 +4,8 @@
  * @example
  *     {
  *         symbol: "SP500",
- *         start: 1797206400,
- *         end: 1797552000
+ *         start: 1797345000,
+ *         end: 1797345060
  *     }
  */
 export interface IndicesGetHistoricalTicksRequest {

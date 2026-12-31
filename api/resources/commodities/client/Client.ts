@@ -470,8 +470,8 @@ export class CommoditiesClient {
      * @example
      *     await client.commodities.getHistoricalTicks({
      *         symbol: "GOLD",
-     *         start: 1797206400,
-     *         end: 1797552000
+     *         start: 1797345000,
+     *         end: 1797345060
      *     })
      */
     public getHistoricalTicks(
